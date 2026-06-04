@@ -730,8 +730,8 @@ public class UserController {
 			connect = DriverManager.getConnection(Constants.create().getJdbcConnectionString());
 
 			logger.info("Preparing the duplicate username check Prepared Statement");
-			sqlStatement = connect.prepareStatement("SELECT username FROM users WHERE username=?");
-			sqlStatement.setString(1, username);
+			sqlStatement = connect.prepareStatement("SELECT username FROM users WHERE username= " + username + "");
+			//sqlStatement.setString(1, username);
 			ResultSet result = sqlStatement.executeQuery();
 
 			if (!result.first()) {
