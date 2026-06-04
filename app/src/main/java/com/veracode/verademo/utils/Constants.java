@@ -13,6 +13,9 @@ public class Constants {
 	private final String JDBC_PASSWORD = "z2^E6J4$;u;d";
 	/* END EXAMPLE VULNERABILITY */
 
+	private final String SPECIAL_PASSWORD = "P@ssw0rd!@#";
+	private final String THEONETRUEPASSWD = "N0t@P@$$w0rd4Y0U!";
+	
 	private String hostname;
 	private String port;
 	private String dbname;
