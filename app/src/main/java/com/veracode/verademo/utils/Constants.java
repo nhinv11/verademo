@@ -14,6 +14,7 @@ public class Constants {
 	/* END EXAMPLE VULNERABILITY */
 
 	private final String SPECIAL_PASSWORD = "P@ssw0rd!@#";
+	private final String THEONETRUEPASSWD = "N0t@P@$$w0rd4Y0U!";
 	
 	private String hostname;
 	private String port;
